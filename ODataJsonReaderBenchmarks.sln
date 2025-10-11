@@ -5,6 +5,14 @@ VisualStudioVersion = 17.14.36518.9 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ODataJsonReaderBenchmarks", "ODataJsonReaderBenchmarks\ODataJsonReaderBenchmarks.csproj", "{FA27E0C1-893D-4B38-ABCB-D1F852E67EF5}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ODL", "ODL", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microsoft.OData.Core", "..\..\..\..\..\Work\odata.net\src\Microsoft.OData.Core\Microsoft.OData.Core.csproj", "{27A74CBD-6DA9-3FE4-4E91-0417172BBA3E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microsoft.OData.Edm", "..\..\..\..\..\Work\odata.net\src\Microsoft.OData.Edm\Microsoft.OData.Edm.csproj", "{98D19BC7-C8E0-27C6-4C25-479451F66563}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microsoft.Spatial", "..\..\..\..\..\Work\odata.net\src\Microsoft.Spatial\Microsoft.Spatial.csproj", "{B92EA23D-E7C8-AFC6-840B-C7EF1652E9A5}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,9 +23,26 @@ Global
 		{FA27E0C1-893D-4B38-ABCB-D1F852E67EF5}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{FA27E0C1-893D-4B38-ABCB-D1F852E67EF5}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{FA27E0C1-893D-4B38-ABCB-D1F852E67EF5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{27A74CBD-6DA9-3FE4-4E91-0417172BBA3E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{27A74CBD-6DA9-3FE4-4E91-0417172BBA3E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{27A74CBD-6DA9-3FE4-4E91-0417172BBA3E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{27A74CBD-6DA9-3FE4-4E91-0417172BBA3E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{98D19BC7-C8E0-27C6-4C25-479451F66563}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{98D19BC7-C8E0-27C6-4C25-479451F66563}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{98D19BC7-C8E0-27C6-4C25-479451F66563}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{98D19BC7-C8E0-27C6-4C25-479451F66563}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B92EA23D-E7C8-AFC6-840B-C7EF1652E9A5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B92EA23D-E7C8-AFC6-840B-C7EF1652E9A5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B92EA23D-E7C8-AFC6-840B-C7EF1652E9A5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B92EA23D-E7C8-AFC6-840B-C7EF1652E9A5}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{27A74CBD-6DA9-3FE4-4E91-0417172BBA3E} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{98D19BC7-C8E0-27C6-4C25-479451F66563} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{B92EA23D-E7C8-AFC6-840B-C7EF1652E9A5} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {F6D25F6A-4125-484D-AC48-AA2AC9D77B19}

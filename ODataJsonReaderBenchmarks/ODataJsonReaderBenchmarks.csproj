@@ -19,4 +19,10 @@
 	  <ProjectReference Include="..\..\..\..\..\..\Work\odata.net\src\Microsoft.Spatial\Microsoft.Spatial.csproj" />
 	</ItemGroup>
 
+	<ItemGroup>
+	  <None Update="SamplePayloadWithValues.json">
+	    <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+	  </None>
+	</ItemGroup>
+
 </Project>
