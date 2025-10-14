@@ -1,5 +1,11 @@
 {
-  "@odata.context": "https://tempuri.org/$metadata#Samples/$entity",
+            
+               
+                                   "@odata.context": "https://tempuri.org/$metadata#Samples/$entity",
+
+
+
+
   "Property0": 1,
   "GeographyPointCollectionProperty": [
     {
@@ -37,7 +43,17 @@
       }
     }
   ],
-  "DynamicPrimitiveProperty@odata.type": "#Edm.Double",
+  
+  
+                        "DynamicPrimitiveProperty@odata.type": "#Edm.Double",
+
+
+
+
+
+
+
+
   "DynamicPrimitiveProperty": 3.14159265359,
   "DynamicSpatialProperty@odata.type": "#Edm.GeographyPoint",
   "DynamicSpatialProperty": {
@@ -63,7 +79,7 @@
   },
   "CoordinateCollectionProperty": [
     {
-      "Longitude": 47.64229583688,
+      "Longitude": 47.64229583688                   ,
       "Latitude": -122.13694393057
     },
     {
@@ -74,8 +90,12 @@
   "EntityCollectionProperty": [
     {
       "@odata.id": "http://tempuri.org/Customers(1)",
+
+
       "Id": 1,
       "Name": "Customer 1"
+
+
     },
     {
       "@odata.id": "http://tempuri.org/Customers(2)",
@@ -100,6 +120,17 @@
       "Longitude": -1.25873495895,
       "Latitude": 36.80558172342
     }
+
+
+
+
+
+
+
+
+
+
+
   ],
   "Property2": "False",
   "Property3": null,
@@ -117,6 +148,8 @@
   "Property15": null,
   "Property16": null,
   "Property17": null,
+
+
   "Property18": "True",
   "Property19": -23027,
   "Property20": 873691546,
@@ -147,6 +180,10 @@
   "Property45": null,
   "Property46": null,
   "Property47": null,
+
+
+
+
   "Property48": null,
   "Property49": null,
   "Property50": "False",
@@ -183,7 +220,7 @@
   "Property81": null,
   "Property82": "True",
   "Property83": -6250,
-  "Property84": 668745533,
+  "Property84":                                     668745533,
   "Property85": null,
   "Property86": 3512998.2809084720314362157773,
   "Property87": null,
@@ -485,7 +522,7 @@
   "Property383": null,
   "Property384": null,
   "Property385": "53429cfb-644c-402b-8554-6fc4b3acc067",
-  "Property386": "False",
+  "Property386": "False"                              ,
   "Property387": 3460,
   "Property388": 1176912172,
   "Property389": 6632899828753611706,
@@ -744,6 +781,19 @@
   "Property637": null,
   "Property638": null,
   "Property639": null,
+
+
+
+
+
+
+
+
+
+
+
+
+
   "Property640": null,
   "Property641": null,
   "Property642": null,
@@ -778,8 +828,8 @@
 
   "Property671": null,
   "Property672": null,
-  "Property673": "0ccdec87-fd5b-4019-910e-aed0a4ee9c35",
-  "Property674": "True",
+  "Property673": "0ccdec87-fd5b-4019-910e-aed0a4ee9c35"                            ,
+  "Property674"                                : "True",
   "Property675": -12723,
   "Property676": 1764318285,
   "Property677": 122422133474942147,
@@ -817,7 +867,7 @@
   "Property708": 672377248,
   "Property709": 8341419873189121802,
   "Property710": 26177075005.169228020785156512,
-  "Property711": null,
+                                                   "Property711": null,
   "Property712": 0.25769286938157465,
   "Property713": null,
   "Property714": null,
@@ -2993,15 +3043,15 @@
   "Property2816": null,
   "Property2817": "21e768d7-a5b7-4501-8118-f4ee0d77af71",
   "Property2818": null,
-  "Property2819": 9680,
-  "Property2820": null,
-  "Property2821": null,
-  "Property2822": 22366686089421829166050217.958,
-  "Property2823": 0.7449493,
-  "Property2824": 0.8517504344614908,
-  "Property2825": "15dc65fd-522e-4d3e-babc-e09de8f69955",
-  "Property2826": null,
-  "Property2827": null,
+                                  "Property2819": 9680,
+                                  "Property2820": null,
+                                  "Property2821": null,
+                                  "Property2822": 22366686089421829166050217.958,
+                                  "Property2823": 0.7449493,
+                                  "Property2824": 0.8517504344614908,
+                                  "Property2825": "15dc65fd-522e-4d3e-babc-e09de8f69955",
+                                  "Property2826": null,
+                                  "Property2827": null,
   "Property2828": null,
   "Property2829": -82,
   "Property2830": null,
@@ -3025,14 +3075,14 @@
   "Property2847": null,
   "Property2848": null,
   "Property2849": null,
-  "Property2850": null,
-  "Property2851": null,
-  "Property2852": null,
-  "Property2853": 7875019557231585886,
-  "Property2854": null,
-  "Property2855": null,
-  "Property2856": null,
-  "Property2857": null,
+            "Property2850": null,
+            "Property2851": null,
+            "Property2852": null,
+            "Property2853": 7875019557231585886,
+            "Property2854": null,
+            "Property2855": null,
+            "Property2856": null,
+            "Property2857": null,
   "Property2858": null,
   "Property2859": null,
   "Property2860": 172,
@@ -3146,10 +3196,10 @@
   "Property2964": null,
   "Property2965": 2442150196284455501,
   "Property2966": 3366810381.9295453911089226235,
-  "Property2967": null,
-  "Property2968": null,
-  "Property2969": null,
-  "Property2970": null,
+                    "Property2967": null,
+                    "Property2968": null,
+                    "Property2969": null,
+                    "Property2970": null,
   "Property2971": null,
   "Property2972": null,
   "Property2973": -9,
@@ -3165,6 +3215,10 @@
   "Property2983": 0.0012090257,
   "Property2984": null,
   "Property2985": "41a4c225-01ba-408a-af6c-684f6388d6b9",
+
+
+
+
   "Property2986": null,
   "Property2987": null,
   "Property2988": 218,
@@ -3174,11 +3228,19 @@
   "Property2991": null,
   "Property2992": null,
   "Property2993": "d1135f6a-f422-4c84-a2d7-10020db586d3",
+
+
+
+
   "Property2994": "False",
   "Property2995": -8030,
   "Property2996": 1994249385,
   "Property2997": null,
   "Property2998": null,
   "Property2999": null,
+
+
+
+
   "Property3000": 0.6950238342921932
 }
